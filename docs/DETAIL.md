@@ -77,8 +77,8 @@ Arguments are passed as real argv entries, so non-ASCII values reach the process
 
 ```yaml
 - id: tools-dir
-  name: '@local/dsh-tools-dir'
+  name: 'dsh-tools-dir'
   config:
     dirs: []      # scan roots; empty means [<dshHome>/tools]
-    prefix: ''    # prepended to every registered tool name
+    prefix: ''    # lowercased, characters outside a-z0-9_ removed, prepended to every tool name
 ```

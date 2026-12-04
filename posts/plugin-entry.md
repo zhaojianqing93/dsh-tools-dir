@@ -33,11 +33,13 @@ DeepSeek Harness 从磁盘发现 skills（项目内 `.dsh/skills`、`customSkill
 
 **安装**
 
-Host-only bundle，没有 npm 包：克隆仓库，在 **Plugins** 页面选择添加本地目录，指向仓库根目录，然后启用。启用后工具立即注册，不需要重启。
+已发布到 npm：`dsh-tools-dir`。
 
 ```
-git clone https://github.com/zhaojianqing93/dsh-tools-dir
+dsh plugin --profile <name> add dsh-tools-dir
 ```
+
+或在 **Plugins** 页面按 registry spec `dsh-tools-dir` 安装并启用。启用后工具立即注册，不需要重启。
 
 **已知限制**
 

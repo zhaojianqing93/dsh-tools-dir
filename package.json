@@ -1,9 +1,19 @@
 {
-  "name": "@local/dsh-tools-dir",
+  "name": "dsh-tools-dir",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "description": "Expose a user-level tools directory as DSH tools.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "tools"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhaojianqing93/dsh-tools-dir.git"
+  },
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
@@ -14,7 +24,8 @@
     "cordis.patch.yml",
     "docs",
     "locale/*.json",
-    "icon.svg"
+    "icon.svg",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {

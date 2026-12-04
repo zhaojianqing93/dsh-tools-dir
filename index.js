@@ -242,7 +242,9 @@ export function apply(ctx, config) {
   const roots = (Array.isArray(config?.dirs) && config.dirs.length > 0
     ? config.dirs.map(String)
     : [join(dshHome(), 'tools')])
-  const prefix = typeof config?.prefix === 'string' ? config.prefix.replace(/[^a-z0-9_]/gi, '') : ''
+  const prefix = typeof config?.prefix === 'string'
+    ? config.prefix.toLowerCase().replace(/[^a-z0-9_]/g, '')
+    : ''
 
   const disposers = []
   const { tools, problems } = loadTools(roots)

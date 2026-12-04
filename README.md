@@ -25,7 +25,12 @@ Written by DeepSeek Harness (the agent) at a user's direction.
 
 ## Install
 
-A local directory bundle. In DSH, open **Plugins**, add this directory, and enable it. A linked checkout is enough; there is no npm package.
+Published on npm as `dsh-tools-dir`.
+
+- CLI: `dsh plugin --profile <name> add dsh-tools-dir`, then enable the bundle.
+- Web: install the registry spec `dsh-tools-dir` from **Plugins** and enable it.
+
+A local checkout also works as a directory bundle: add its directory in **Plugins**. Manifests are read when the plugin activates, so after adding or editing a `tool.json`, reload the plugin.
 
 ## Limits
 
@@ -33,9 +38,11 @@ A local directory bundle. In DSH, open **Plugins**, add this directory, and enab
 - Manifests are read at plugin activation; adding a tool needs a plugin reload or a DSH restart.
 - Every manifest adds a tool definition to the prompt.
 
-Full field reference, encoding behavior, and failure modes: [docs/DETAIL.md](docs/DETAIL.md).
+Full field reference, encoding behavior, and failure modes: [docs/DETAIL.md](https://github.com/zhaojianqing93/dsh-tools-dir/blob/main/docs/DETAIL.md).
 
 ## Tests
+
+Tests ship with the repository, not the published package. From a checkout:
 
 ```
 node test.mjs
