@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "工具目录",
+    "description": "把 <dshHome>/tools/<名字>/tool.json 清单注册成可调用的 DSH 工具：个人脚本放进目录即安装，不必打包插件。"
+  }
+}

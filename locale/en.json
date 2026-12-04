@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tools directory",
+    "description": "Turns every <dshHome>/tools/<name>/tool.json manifest into a callable DSH tool, so a personal script is installed by dropping a folder instead of packaging a plugin."
+  }
+}

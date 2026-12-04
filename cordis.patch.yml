@@ -1,0 +1,6 @@
+- insert:
+    - id: tools-dir
+      name: '@local/dsh-tools-dir'
+      config:
+        dirs: []
+        prefix: ''
