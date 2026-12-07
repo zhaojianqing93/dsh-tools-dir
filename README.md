@@ -32,6 +32,15 @@ Published on npm as `dsh-tools-dir`.
 
 A local checkout also works as a directory bundle: add its directory in **Plugins**. Manifests are read when the plugin activates, so after adding or editing a `tool.json`, reload the plugin.
 
+### Discover
+
+This repository also publishes a one-plugin index. Turn on **Experimental plugins → Custom plugin indexes**, then add one of these under **Plugins → Discover → Add index source**:
+
+- `https://zhaojianqing93.github.io/dsh-tools-dir/market/index.json` (GitHub Pages)
+- `https://cdn.jsdelivr.net/gh/zhaojianqing93/dsh-tools-dir@main/docs/market/index.json` (jsDelivr)
+
+Neither is required for the npm install above.
+
 ## Limits
 
 - The process runs with the DSH host's privileges, **not** through the session sandbox: in a read-only session this tool can still write outside the workspace. That is why this capability belongs in core long-term.

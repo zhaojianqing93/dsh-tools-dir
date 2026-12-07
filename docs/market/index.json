@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "title": { "en": "dsh-tools-dir", "zh": "dsh-tools-dir" },
+  "description": {
+    "en": "Plugins for deepseek-harness by zhaojianqing93.",
+    "zh": "zhaojianqing93 的 deepseek-harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-tools-dir",
+      "title": { "en": "Tools directory", "zh": "用户级 tools 目录" },
+      "description": {
+        "en": "Every subdirectory of ~/.dsh/tools with a tool.json becomes a callable DSH tool. No packaging, no build step, no plugin code per script.",
+        "zh": "~/.dsh/tools 下每个带 tool.json 的子目录都变成一个可调用的 DSH 工具，无需打包、无需构建、无需为每个脚本写插件代码。"
+      },
+      "icon": "icons/dsh-tools-dir.svg",
+      "author": "zhaojianqing93",
+      "homepage": "https://github.com/zhaojianqing93/dsh-tools-dir#readme",
+      "repository": { "url": "https://github.com/zhaojianqing93/dsh-tools-dir" },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796415958,
+          "source": { "type": "npm" }
+        }
+      ]
+    }
+  ]
+}
